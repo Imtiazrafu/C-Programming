@@ -1,0 +1,17 @@
+#include<stdio.h>
+#include<conio.h>
+void main(){
+clrscr();
+  int i,num,sum=0;
+  printf("Enter a number:");
+  scanf("%d",&num);
+  for(i=1;i<=num/2;i++)
+     {
+     if(num%i==0)
+     sum=sum+i;
+     }
+  if(sum==num)
+  printf("The number is a perfect number");
+  else
+  printf("The number is not a perfect number");
+getch();}
